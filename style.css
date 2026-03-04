@@ -1,0 +1,51 @@
+:root {
+    --v-accent: #ff4655;
+    --v-bg: #060b10;
+    --v-panel: #101820;
+    --v-text: #ece8e1;
+}
+
+body {
+    background: var(--v-bg); color: var(--v-text);
+    font-family: 'Segoe UI', sans-serif; margin: 0;
+}
+
+.minimal-header {
+    display: flex; flex-direction: column; align-items: center; gap: 15px;
+    padding: 20px; background: var(--v-panel); border-bottom: 1px solid #252a30;
+    position: sticky; top: 0; z-index: 100;
+}
+
+.brand { font-weight: 800; font-size: 1.2rem; letter-spacing: 2px; }
+.brand span { color: var(--v-accent); }
+
+.search-group { display: flex; gap: 8px; width: 100%; }
+.search-group select {
+    background: #000; border: 1px solid #333; color: white;
+    padding: 10px; border-radius: 4px; flex: 1; outline: none;
+    appearance: none;
+}
+
+.side-selector { background: #000; border-radius: 4px; padding: 3px; display: flex; width: 100%; }
+.toggle-btn { flex: 1; background: transparent; border: none; color: #666; padding: 10px; cursor: pointer; font-weight: bold; }
+.toggle-btn.active { background: var(--v-accent); color: white; }
+
+.content-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; padding: 20px; }
+.lineup-item { background: var(--v-panel); border: 1px solid #252a30; cursor: pointer; }
+.thumb { height: 170px; background-size: cover; background-position: center; position: relative; }
+.map-tag { position: absolute; top: 10px; right: 10px; background: var(--v-accent); font-size: 0.7rem; padding: 2px 6px; }
+
+/* Modal amb scroll */
+.modal {
+    display: none; position: fixed; inset: 0; background: var(--v-bg); 
+    z-index: 1000; overflow-y: auto; 
+}
+.modal-inner { width: 100%; max-width: 800px; margin: 0 auto; }
+.close-btn { background: none; border: none; color: var(--v-accent); padding: 20px; cursor: pointer; font-weight: bold; }
+
+.preview-container { position: relative; cursor: pointer; background: #000; }
+#viewMiniatura { width: 100%; height: auto; display: block; opacity: 0.8; }
+.play-overlay { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 4rem; color: var(--v-accent); }
+
+.info-pane { padding: 25px; }
+.badge { color: var(--v-accent); font-weight: bold; text-transform: uppercase; font-size: 0.8rem; }

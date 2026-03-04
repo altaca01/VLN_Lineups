@@ -1,0 +1,37 @@
+{
+  "agents": {
+    "Sova": [
+      {
+        "id": 1,
+        "mapa": "Ascent",
+        "titol": "Recon dart A Main",
+        "categoria": "Atac",
+        "descripcio": "Lineup per netejar la zona d'entrada des de base. Cau exactament a la cantonada dreta.",
+        "url_video": "videos/sova/atac/A_Main_Recon_Sova_1.mp4",
+        "miniatura": "imgs/sova/atac/A_Main_Recon_Sova_1.jpg"
+      }
+    ],
+    "Viper": [
+      {
+        "id": 2,
+        "mapa": "Bind",
+        "titol": "Veneno B",
+        "categoria": "Atac",
+        "descripcio": "Molly per evitar el defuse al site de B. Es tira des de llarga.",
+        "url_video": "videos/viper/atac/viper_b_site.mp4",
+        "miniatura": "imgs/viper/atac/viper_b_site.jpg"
+      }
+    ],
+    "Killjoy": [
+      {
+        "id": 3,
+        "mapa": "Ascent",
+        "titol": "Nanoenjambre A",
+        "categoria": "Defensa",
+        "descripcio": "Granada per denegar el plantat a la zona tancada d'A.",
+        "url_video": "videos/kj/defensa/kj_a_retake.mp4",
+        "miniatura": "imgs/kj/defensa/kj_a_retake.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VALORANT LINEUPS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="minimal-header">
+        <div class="brand">VALORANT<span>LINEUPS</span></div>
+        
+        <div class="search-group">
+            <select id="agentSelect" onchange="renderPlatform()">
+                <option value="all">Tots els Agents</option>
+            </select>
+            <select id="mapSelect" onchange="renderPlatform()">
+                <option value="all">Tots els Mapes</option>
+            </select>
+        </div>
+
+        <div class="side-selector">
+            <button id="btnAtac" class="toggle-btn active" onclick="setSide('Atac')">ATAC</button>
+            <button id="btnDefensa" class="toggle-btn" onclick="setSide('Defensa')">DEFENSA</button>
+        </div>
+    </header>
+
+    <main id="mainContent" class="content-grid"></main>
+
+    <div id="playerModal" class="modal">
+        <div class="modal-inner">
+            <button class="close-btn" onclick="closePlayer()">✕ Tornar</button>
+            
+            <div class="preview-container" onclick="startFullVideo()">
+                <img id="viewMiniatura" src="" alt="Preview">
+                <div class="play-overlay">▶</div>
+            </div>
+
+            <div class="info-pane">
+                <h2 id="viewTitol"></h2>
+                <span id="viewCat" class="badge"></span>
+                <p id="viewDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <video id="hiddenVideo" style="display:none;"></video>
+
+    <script src="script.js"></script>
+</body>
+</html>
